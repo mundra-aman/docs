@@ -1,0 +1,98 @@
+---
+title: "Visibility Score: Your AI Search Presence Rating"
+description: "Understand how CogNerd calculates your 0–100 AI Visibility Score, what each component means, and how to use trends to measure your optimization impact."
+---
+
+Your AI Visibility Score is a single number between 0 and 100 that measures how prominently your brand appears across AI search platforms. It combines mention frequency, citation rate, sentiment, platform coverage, and source quality into one benchmark you can track over time. A rising score means AI models are recommending your brand more often, citing your content more reliably, and representing you more positively — across more platforms.
+
+## How the score is calculated
+
+Your overall score is a weighted composite of five components. Each component contributes differently to the final number:
+
+<CardGroup cols={2}>
+  <Card title="Mention frequency" icon="repeat">
+    How often your brand appears in AI-generated responses across all queried platforms. Higher frequency means AI models are more likely to surface your brand unprompted.
+  </Card>
+  <Card title="Citation rate" icon="book-open">
+    The proportion of AI responses that link back to or attribute content from your website. Citations signal that AI models treat your site as a credible source.
+  </Card>
+  <Card title="Sentiment" icon="thumbs-up">
+    The overall tone of responses that mention your brand. Positive sentiment raises your score; negative sentiment lowers it, even if mention volume is high.
+  </Card>
+  <Card title="Platform coverage" icon="globe">
+    The number of distinct AI platforms where your brand appears. Appearing on ChatGPT alone is weaker than appearing consistently across ChatGPT, Gemini, Claude, and Perplexity.
+  </Card>
+  <Card title="Source quality" icon="star">
+    The authority and relevance of the sources AI models cite when mentioning your brand. Citations from high-authority domains carry more weight than citations from low-authority pages.
+  </Card>
+</CardGroup>
+
+<Info>
+  CogNerd does not publish the exact weighting formula for each component, because the weights are tuned as AI platform behavior evolves. What matters most in practice is improving all five components together rather than optimizing one in isolation.
+</Info>
+
+## Reading the score
+
+### Overall score
+
+Your overall score appears at the top of the Brand Monitor dashboard and updates each time you run an analysis. Use the following ranges as a general benchmark:
+
+| Score range | What it typically means |
+|---|---|
+| 0–20 | Your brand rarely appears in AI-generated answers. Little to no citation activity. |
+| 21–40 | Occasional mentions, mostly on one or two platforms. Inconsistent sentiment. |
+| 41–60 | Moderate presence across several platforms. Some citation activity. Sentiment mixed. |
+| 61–80 | Regular mentions on most major platforms. Strong citation rate. Mostly positive sentiment. |
+| 81–100 | Consistent, positive, multi-platform presence with high citation authority. |
+
+<Tip>
+  Focus on moving up one bracket at a time rather than chasing a perfect score. Moving from 20 to 40 typically requires publishing GEO files and structured content; moving from 60 to 80 requires building citation authority across multiple platforms.
+</Tip>
+
+### Platform breakdown
+
+Below the overall score, the platform breakdown shows a sub-score for each AI platform CogNerd queries. These sub-scores let you see where you are strong and where you have gaps.
+
+A platform sub-score of 0 means your brand did not appear in any AI-generated responses on that platform during the last analysis. These zero-score platforms are your highest-priority targets for improvement.
+
+### Daily trend chart
+
+The trend chart plots your overall score day by day. Use it to:
+
+- Confirm that a GEO file deployment or new content pushed your score upward
+- Detect drops that coincide with negative press or competitor activity
+- Measure the lag between publishing optimizations and seeing results (typically 7–21 days)
+
+<Note>
+  The daily trend chart populates only after you have run at least two analyses. Run your first analysis to establish a baseline, then run subsequent analyses to start building the trend line.
+</Note>
+
+## Improving your score
+
+Each score component maps to a specific set of actions in CogNerd:
+
+<AccordionGroup>
+  <Accordion title="Improve mention frequency">
+    Publish content that answers the questions AI models are most commonly asked in your category. Use **Content Studio** to generate AI-optimized blog posts. The more your content matches the queries AI platforms receive, the more often AI models surface your brand.
+  </Accordion>
+  <Accordion title="Increase citation rate">
+    Deploy **GEO Assets** — particularly `llms.txt`, `site.jsonld`, and `organization.jsonld`. These files give AI crawlers a structured, authoritative description of your brand, making it easier for AI models to cite your site as a primary source.
+  </Accordion>
+  <Accordion title="Improve sentiment">
+    Review the negative mentions identified in Brand Monitor and trace them to their source. Common causes are outdated content, third-party reviews, or inaccurate AI training data. Publish clear, positive, authoritative content that gives AI models better signal to draw from.
+  </Accordion>
+  <Accordion title="Expand platform coverage">
+    If your score is high on ChatGPT but low on Gemini or Perplexity, your content may be optimized for one platform's training data but not others. Use the **AEO Report** diagnostics to identify platform-specific gaps.
+  </Accordion>
+  <Accordion title="Improve source quality">
+    Earn citations from high-authority domains by publishing original research, getting press coverage, and ensuring your structured data (`organization.jsonld`, `website.jsonld`) is valid and complete. Run an **AEO Report** to check your schema validation status.
+  </Accordion>
+</AccordionGroup>
+
+## Score history and exports
+
+Every analysis result is stored in your account history. Access it via **Dashboard → Brand Monitor → History**. You can view the score recorded at each analysis date and compare component-level breakdowns between runs.
+
+<Tip>
+  Track your score before and after deploying GEO Assets or publishing new Content Studio articles to measure the direct impact of those actions. Allow at least one to two weeks between the action and the follow-up analysis for AI platforms to reflect the changes.
+</Tip>

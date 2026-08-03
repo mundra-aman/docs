@@ -1,0 +1,121 @@
+{
+  "projectType": "saas",
+  "projectName": "CogNerd",
+  "projectDescription": "AI search visibility platform that tracks how your brand is mentioned, cited, and recommended across ChatGPT, Claude, Gemini, DeepSeek, and other AI platforms — then helps you optimize your presence.",
+  "theme": "almond",
+  "primaryColor": "#FF751F",
+  "lightColor": "#FFF4EC",
+  "darkColor": "#1a1a1a",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Docs",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "concepts"
+            ]
+          },
+          {
+            "group": "Dashboard",
+            "pages": [
+              "dashboard/brand-monitor",
+              "dashboard/visibility-score",
+              "dashboard/competitors",
+              "dashboard/content-studio",
+              "dashboard/geo-assets",
+              "dashboard/aeo-report"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/add-brand",
+              "guides/track-competitors",
+              "guides/generate-geo-files",
+              "guides/create-content",
+              "guides/run-aeo-report"
+            ]
+          },
+          {
+            "group": "Credits & Plans",
+            "pages": [
+              "credits",
+              "plans"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "faq",
+              "troubleshooting"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Brand Monitor",
+            "pages": [
+              "api/brand-monitor/analyze",
+              "api/brand-monitor/analyses"
+            ]
+          },
+          {
+            "group": "GEO Assets",
+            "pages": [
+              "api/geo-assets/generate",
+              "api/geo-assets/reports"
+            ]
+          },
+          {
+            "group": "Content Studio",
+            "pages": [
+              "api/content-studio/create-blog",
+              "api/content-studio/aeo-report"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "AI visibility monitoring across ChatGPT, Claude, Gemini, DeepSeek, Grok, and 10+ platforms",
+    "Brand analysis with real-time streaming insights via SSE",
+    "Competitor benchmarking and side-by-side visibility comparison",
+    "GEO file generation (llms.txt, robots.txt, schema.org JSON-LD, sitemap, entity graph)",
+    "AEO (Answer Engine Optimization) audit report with PDF export",
+    "Content Studio for AI-optimized blog and social content generation",
+    "Credit-based usage system (Chat: 5, Blog: 10-30, Brand Analysis: 30, GEO Assets: 20, AEO Report: 50)",
+    "Dashboard with visibility score, trend charts, platform breakdown, and source attribution"
+  ],
+  "publicApiSurface": [
+    "POST /api/auth/register",
+    "POST /api/auth/login",
+    "GET /api/auth/me",
+    "POST /api/brand-monitor/scrape",
+    "POST /api/brand-monitor/analyze (SSE streaming)",
+    "GET /api/brand-monitor/analyses",
+    "GET /api/brand-monitor/analyses/:id",
+    "DELETE /api/brand-monitor/analyses/:id",
+    "POST /api/geo-assets/generate",
+    "GET /api/geo-assets/job/:jobId/status",
+    "GET /api/geo-assets/reports",
+    "GET /api/geo-assets/reports/:jobId",
+    "GET /api/geo-assets/reports/:jobId/download",
+    "POST /content-studio/create-blog",
+    "POST /aeo-reports/generate"
+  ]
+}

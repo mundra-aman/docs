@@ -1,0 +1,75 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "almond",
+  "name": "CogNerd",
+  "colors": {
+    "primary": "#FF751F",
+    "light": "#FFF4EC",
+    "dark": "#1a1a1a"
+  },
+  "navbar": {
+    "primary": {
+      "type": "github",
+      "href": "https://github.com/adsmundra/cognerd"
+    },
+    "links": []
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Docs",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "concepts"
+            ]
+          },
+          {
+            "group": "Dashboard",
+            "pages": [
+              "dashboard/brand-monitor",
+              "dashboard/visibility-score",
+              "dashboard/competitors",
+              "dashboard/content-studio",
+              "dashboard/geo-assets",
+              "dashboard/aeo-report",
+              "dashboard/agxp-ai-generative-experience-platform",
+              "dashboard/ugc-ai-reels"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/add-brand",
+              "guides/track-competitors",
+              "guides/generate-geo-files",
+              "guides/create-content",
+              "guides/run-aeo-report"
+            ]
+          },
+          {
+            "group": "Credits & Plans",
+            "pages": [
+              "credits",
+              "plans"
+            ]
+          },
+          {
+            "group": "Help",
+            "pages": [
+              "faq",
+              "troubleshooting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "appearance": {
+    "strict": true,
+    "default": "light"
+  }
+}
